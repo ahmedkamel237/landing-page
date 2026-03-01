@@ -1,0 +1,14 @@
+@import "variables";
+
+.trusted-by {
+  padding-top: 50px;
+  font-size: 15px;
+  color: $dark_gray;
+  padding-bottom: 30px;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    padding-bottom: 50px;
+  }
+}

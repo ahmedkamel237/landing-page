@@ -1,0 +1,35 @@
+@import "config";
+@import "bunner";
+@import "trusted-by";
+@import "variables";
+@import "benefits";
+@import "amplify_insights_grid";
+@import "hero";
+@import "see-big__picture";
+@import "why_choose_area";
+@import "buttons";
+@import "tabile";
+@import "author";
+@import "header";
+@import "map_section";
+@import "connect-with-us";
+@import "footer";
+@import "responcive";
+
+main {
+  padding: 0 40px;
+  font-weight: 400;
+  font-family: "Crimson Text", serif;
+
+  h1 {
+    font-size: 160px;
+  }
+
+  hr {
+    width: 100%;
+  }
+
+  li {
+    display: inline;
+  }
+}

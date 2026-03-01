@@ -1,0 +1,53 @@
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+@keyframes scrollAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scroll-element {
+  animation: scrollAnimation 0.5s ease-in-out;
+}
+
+@mixin transition-ease {
+  transition: all 0.5s ease-in-out;
+}
+
+@mixin device-sm {
+  @media only screen and (max-width: 576px) {
+    @content;
+  }
+}
+
+@mixin device-md {
+  @media only screen and (min-width: 576px) {
+    @content;
+  }
+}
+
+@mixin device-lg {
+  @media only screen and (min-width: 768px) {
+    @content;
+  }
+}
+
+@mixin device-xl {
+  @media only screen and (min-width: 992px) {
+    @content;
+  }
+}
+
+@mixin device-2xl {
+  @media only screen and (min-width: 1200px) {
+    @content;
+  }
+}

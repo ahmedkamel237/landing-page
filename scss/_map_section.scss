@@ -1,0 +1,41 @@
+.map-section {
+  padding-bottom: 120px;
+  &__title {
+    display: flex;
+    align-items: center;
+  }
+
+  h2 {
+    font-size: 60px;
+    flex: 1;
+  }
+
+  &__grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  &__item {
+    border-top: 1px #e9e9e9 solid;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    h2 {
+      font-size: 80px;
+      color: #929292;
+      flex: 1;
+    }
+
+    h3 {
+      font-size: 18px;
+      color: black;
+      // padding-bottom: 20px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #6f6f6f;
+    }
+  }
+}
