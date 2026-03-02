@@ -5,7 +5,7 @@ header {
 
   .header-title {
     flex: 1;
-    
+
     font-size: 30px;
     font-weight: 500;
   }
@@ -22,7 +22,8 @@ header {
   margin-right: 38%;
   border-radius: 45px;
 
-  backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px 20px);
+  background: rgba(255, 255, 255, 0.5);
 
   &-item {
     font-size: 16px;
